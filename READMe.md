@@ -32,12 +32,7 @@ for task management, progress calculation, and data storage.
 **test_project.py:** Contains automated tests using pytest
 to verify the application's functionality.
 
-**tasks.json:** Stores task information so it remains
-available when the application is restarted.
 
-**requirements.txt:** Lists external dependencies required
-by the project. The application itself uses Python's
-standard library.
 
 ### Design Decisions
 
